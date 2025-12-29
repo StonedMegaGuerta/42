@@ -1,0 +1,14 @@
+# build artifacts
+*.o
+*.a
+*.out
+a.out
+*.dSYM/
+
+# macOS noise
+.DS_Store
+
+# common temp files
+*~
+*.swp
+
